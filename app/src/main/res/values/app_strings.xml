@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">MBDA</string>
+    <string name="app_accounts" formatted="false">Accounts</string>
+    <string name="app_settings" formatted="false">Settings</string>
+    <string name="app_map" formatted="false">Find an ATM</string>
+    <string name="app_username" formatted="false">Username</string>
+    <string name="app_password" formatted="false">Password</string>
+    <string name="app_login" formatted="false">Log in</string>
+    <string name="app_logout" formatted="false">Log out</string>
+    <string name="app_scan_title" formatted="false">Scan ATM QR code</string>
+    <string name="app_camera_needed" formatted="false">Camera permission is required to scan.</string>
+    <string name="app_saved_tx" formatted="false">Pre-staged transactions</string>
+    <string name="app_delete" formatted="false">Delete</string>
+    <string name="app_no_accounts" formatted="false">No accounts found.</string>
+    <string name="app_directions" formatted="false">Directions</string>
+</resources>

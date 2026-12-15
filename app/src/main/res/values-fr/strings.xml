@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="admincasscounter_empty" formatted="false">Empty</string>
+    <string name="admincommands_nocommand" formatted="false">Aucune instruction n\'a été donnée</string>
+    <string name="admincommands_numberofdelivered" formatted="false">Nombre d\'instructions données: %i</string>
+    <string name="admincommands_wanttosend" formatted="false">Souhaitez vous envoyer cette instruction?</string>
+    <string name="alert_enterpassword" formatted="false">Please enter your username and password.</string>
+    <string name="alert_error" formatted="false">Erreur</string>
+    <string name="alert_info" formatted="false">Déconnexion automatique</string>
+    <string name="alert_information" formatted="false">Information</string>
+    <string name="alert_reauthentication" formatted="false">Reauthentication needed</string>
+    <string name="alert_sessiontimeout" formatted="false">Your login session has expired.</string>
+    <string name="alert_supportrequest" formatted="false">Support Request</string>
+    <string name="approvalLevel_standard" formatted="false">Default level</string>
+    <string name="approvalLevel_supervisor" formatted="false">Supervisor</string>
+    <string name="approvalcashin_all" formatted="false">All</string>
+    <string name="approvalcashin_counterfeit" formatted="false">Counterfeit</string>
+    <string name="approvalcashin_denomination" formatted="false">Denomination</string>
+    <string name="approvalcashin_hint" formatted="false">Please check the amounts.</string>
+    <string name="approvalcashin_suspect" formatted="false">Suspect counterfeit</string>
+    <string name="authorize_payment" formatted="false">Authorize payment</string>
+    <string name="business" formatted="false">Entreprise</string>
+    <string name="button_amount" formatted="false">Quantité</string>
+    <string name="button_authenticate" formatted="false">Authentifier</string>
+    <string name="button_back" formatted="false">En arrière</string>
+    <string name="button_cancel" formatted="false">Annuler</string>
+    <string name="button_change" formatted="false">Change</string>
+    <string name="button_clear" formatted="false">Claire</string>
+    <string name="button_close" formatted="false">Fermer</string>
+    <string name="button_confirm" formatted="false">Confirm</string>
+    <string name="button_finish" formatted="false">Fini</string>
+    <string name="button_next" formatted="false">Plus</string>
+    <string name="button_no" formatted="false">Non</string>
+    <string name="button_ok" formatted="false">Ok</string>
+    <string name="button_reset" formatted="false">Reset</string>
+    <string name="button_search" formatted="false">Recherche</string>
+    <string name="button_select" formatted="false">Sélectionner</string>
+    <string name="button_showcode" formatted="false">Afficher le code de transaction</string>
+    <string name="button_yes" formatted="false">Oui</string>
+    <string name="cardless_actionsheet_cardless" formatted="false">L\'authentification sans carte</string>
+    <string name="cardless_actionsheet_prestage_cashin" formatted="false">Préparer le dépot</string>
+    <string name="cardless_actionsheet_prestage_cashout" formatted="false">Préparer le retrait</string>
+    <string name="cardless_actionsheet_title" formatted="false">Se il vous plaît choisir ...</string>
+    <string name="changepw_LOGINNAME_ALREADY_IN_USE" formatted="false">The loginname is already in use by another user.</string>
+    <string name="changepw_MaxLength" formatted="false">Please enter maximum %s characters.</string>
+    <string name="changepw_MinLength" formatted="false">Please enter minimum %s characters.</string>
+    <string name="changepw_PINPOL_0" formatted="false">\</string>
+    <string name="changepw_PINPOL_1" formatted="false">Allowed characters: %s</string>
+    <string name="changepw_PINPOL_2" formatted="false">Required characters: %s</string>
+    <string name="changepw_PINPOL_3" formatted="false">Allowed start characters: %s</string>
+    <string name="changepw_PWD_FAILED_PINPOLICIES" formatted="false">The new password can not be processed. New password did not match the policy.</string>
+    <string name="changepw_PWD_NEW_PASSWD_TO_LONG" formatted="false">The new password can not be processed. New password is too long to fulfill the policy.</string>
+    <string name="changepw_PWD_NEW_PASSWD_TO_SHORT" formatted="false">The new password can not be processed. New password is too short to fulfill the policy.</string>
+    <string name="changepw_PWD_NEW_PASSWD_USED" formatted="false">The new password can not be processed. New password is already used.</string>
+    <string name="changepw_PWD_PATTERNLIST_MATCH" formatted="false">The new password can not be processed. New password matches the blacklist.</string>
+    <string name="changepw_PWD_WRONG_OLD_PASSWD" formatted="false">The new password can not be processed. Wrong old password has been entered.</string>
+    <string name="changepw_enternewpassword" formatted="false">Enter your new password.</string>
+    <string name="changepw_generalerror" formatted="false">The new password can not be processed. A general error occured.</string>
+    <string name="changepw_headline" formatted="false">Please change password</string>
+    <string name="changepw_newpw" formatted="false">New password</string>
+    <string name="changepw_oldpw" formatted="false">Old password</string>
+    <string name="changepw_passwordempty" formatted="false">Your old password, new password or confirmation password must not be empty.</string>
+    <string name="changepw_passwordmismatch" formatted="false">Your new password and confirmation password do not match.</string>
+    <string name="changepw_retypepw" formatted="false">Retype password</string>
+    <string name="checkoperationresult_0" formatted="false">Check operation result unknown.</string>
+    <string name="checkoperationresult_2" formatted="false">Check transaction is already claimed.</string>
+    <string name="checkoperationresult_3" formatted="false">Check transaction not found.</string>
+    <string name="checkoperationresult_4" formatted="false">Check Id not found.</string>
+    <string name="checkoperationresult_5" formatted="false">Data not found.</string>
+    <string name="checkoperationresult_6" formatted="false">Check failed to set data.</string>
+    <string name="checkvalidation_approved" formatted="false">Accepted</string>
+    <string name="checkvalidation_comments" formatted="false">Comments</string>
+    <string name="checkvalidation_consumerdeclined" formatted="false">Consumer declined</string>
+    <string name="checkvalidation_declined" formatted="false">Teller declined</string>
+    <string name="checkvalidation_deposit" formatted="false">deposit</string>
+    <string name="checkvalidation_pending" formatted="false">Check needs review</string>
+    <string name="checkvalidation_signers" formatted="false">Conductors</string>
+    <string name="checkvalidation_systemdeclined" formatted="false">System declined</string>
+    <string name="checkvalidation_unknown" formatted="false">Check needs review</string>
+    <string name="checkvalidation_validationfailed" formatted="false">Incapacité à valider le résultat.</string>
+    <string name="city_1" formatted="false">Granville, NY</string>
+    <string name="city_10" formatted="false">Wilmington, DE</string>
+    <string name="city_2" formatted="false">Utica, NY</string>
+    <string name="city_3" formatted="false">New York, NY</string>
+    <string name="city_4" formatted="false">New York, NY</string>
+    <string name="city_5" formatted="false">Portsmouth, VA</string>
+    <string name="city_6" formatted="false">East Greenwich, RI</string>
+    <string name="city_7" formatted="false">Hampton, NH</string>
+    <string name="city_8" formatted="false">Providence, RI</string>
+    <string name="city_9" formatted="false">Newark, DE</string>
+    <string name="codelist_expired" formatted="false">expired</string>
+    <string name="codelist_notvalidyet" formatted="false">not yet valid</string>
+    <string name="codelist_operating" formatted="false">operating</string>
+    <string name="consumerLevelMessage_highlysensitive" formatted="false">Access for this customer is not allowed. Please ask customer to contact his/her responsible Branch for assistance.</string>
+    <string name="consumerLevelMessage_sensitive" formatted="false">Click Yes only if there is a legitimate business purpose for viewing or performing transactions. Activity is monitored to ensure appropriate use.</string>
+    <string name="consumerLevelTitle_highlysensitive" formatted="false">Sensitive Customer Information - Access Restricted</string>
+    <string name="consumerLevelTitle_sensitive" formatted="false">Sensitive Customer Information - Access Alert</string>
+    <string name="customer" formatted="false">Client</string>
+    <string name="customer_message_sender_1" formatted="false">Charles F. Zimmerman | Teller Bank Newtown</string>
+    <string name="customer_message_sender_2" formatted="false">Frank Miller | Teller Bank Newtown</string>
+    <string name="customer_message_sender_3" formatted="false">Paul Young | Teller Bank Newtown</string>
+    <string name="customer_message_subject_1" formatted="false">Free image brochure</string>
+    <string name="customer_message_subject_2" formatted="false">GOLD Credit Card</string>
+    <string name="customer_message_subject_3" formatted="false">Address verification</string>
+    <string name="customer_message_text_1" formatted="false">Dear customer,\n\nYou can get now our free image brochure. The book is a well layouted linen hardcover and contains 320 pages of our company\'s values, results, and targets. It shows you many interesting facts how you benefit from our daily work. Please sign to get the brochure by post. \n\nKind regards \nCharles F. Zimmerman</string>
+    <string name="customer_message_text_2" formatted="false">Dear customer, \n\nWe offer a 10% discount to our new 12co Bank GOLD credit card. This offer is valid 3 weeks from now on. Please sign to get more information by post. Feel free to contact me. \n\nKind regards \nFrank Miller</string>
+    <string name="customer_message_text_3" formatted="false">Dear customer,\n\nMay I ask you to have a look at your address data saved in our system:\n\nOcean Boulevard 541 \n981234 Newhaven Harbor \n\nWe have to prove these data every year for security reasons. Please sign if the data are OK. There is no more to do for you. Thank you very much. \n\nKind regards \nPaul Young</string>
+    <string name="daylimitnomodification_hint" formatted="false">Please check the amounts.\n\nDo you want to accept the transaction even though the intended amount exceeds the day limit? Note: The day limit will not be changed.</string>
+    <string name="device_counter" formatted="false">Counter</string>
+    <string name="device_currency" formatted="false">Currency</string>
+    <string name="device_denomination" formatted="false">Denomination</string>
+    <string name="device_manipulationdetected" formatted="false">Manipulation detected</string>
+    <string name="device_required" formatted="false">Required</string>
+    <string name="device_state" formatted="false">State</string>
+    <string name="device_threshold" formatted="false">Threshold state</string>
+    <string name="device_type" formatted="false">Devicetype</string>
+    <string name="email_name_1" formatted="false">Richard@apple.com</string>
+    <string name="email_name_10" formatted="false">Kate@apple.com</string>
+    <string name="email_name_2" formatted="false">Evelyne@apple.com</string>
+    <string name="email_name_3" formatted="false">Paul@apple.com</string>
+    <string name="email_name_4" formatted="false">Caroline@apple.com</string>
+    <string name="email_name_5" formatted="false">Samuel@apple.com</string>
+    <string name="email_name_6" formatted="false">Walter@apple.com</string>
+    <string name="email_name_7" formatted="false">Celine@apple.com</string>
+    <string name="email_name_8" formatted="false">Paula@apple.com</string>
+    <string name="email_name_9" formatted="false">Jeremy@apple.com</string>
+    <string name="emptyrefill_error" formatted="false">Failed to create an empty &amp; refill transaction.</string>
+    <string name="emptyrefill_headline" formatted="false">Empty &amp; refill</string>
+    <string name="emptyrefill_tableAmount" formatted="false">Amount</string>
+    <string name="emptyrefill_tableAvailable" formatted="false">Available</string>
+    <string name="emptyrefill_tableNote" formatted="false">Note</string>
+    <string name="emptyrefill_total" formatted="false">Total</string>
+    <string name="emptyrefillFinished_headline" formatted="false">Transaction code for empty and refill</string>
+    <string name="emptyrefillfinish_amount" formatted="false">Amount</string>
+    <string name="emptyrefillfinish_denominations" formatted="false">Denominations</string>
+    <string name="emptyrefillfinish_notes" formatted="false">Notes</string>
+    <string name="emptyrefillfinish_number" formatted="false">Number</string>
+    <string name="emptyrefillfinish_transactioncode" formatted="false">Transaction code</string>
+    <string name="error__1004" formatted="false">Could not connect to the server.</string>
+    <string name="error_532000" formatted="false">An internal error occurred (532000).</string>
+    <string name="error_532001" formatted="false">An internal error occurred (532001). Please try again later.</string>
+    <string name="error_532002" formatted="false">An internal error occurred (532002).</string>
+    <string name="error_532003" formatted="false">Your session has expired. Please login again.</string>
+    <string name="error_532004" formatted="false">You don\'t have the necessary right to execute this function.</string>
+    <string name="error_failedtoregister" formatted="false">Failed to register for notifications.</string>
+    <string name="first_name_1" formatted="false">Richard</string>
+    <string name="first_name_10" formatted="false">Kate</string>
+    <string name="first_name_2" formatted="false">Evelyne</string>
+    <string name="first_name_3" formatted="false">Paul</string>
+    <string name="first_name_4" formatted="false">Caroline</string>
+    <string name="first_name_5" formatted="false">Samuel</string>
+    <string name="first_name_6" formatted="false">Walter</string>
+    <string name="first_name_7" formatted="false">Celine</string>
+    <string name="first_name_8" formatted="false">Paula</string>
+    <string name="first_name_9" formatted="false">Jeremy</string>
+    <string name="formatted_customer_data" formatted="false">&lt;style&gt; body { font-family: \'HelveticaNeue\'; font-size: 14px; }&lt;/style&gt;$ 10.000,00&lt;br&gt;Customer group: 1</string>
+    <string name="formatted_transaction_data_1" formatted="false">&lt;style&gt; body { font-family: \'HelveticaNeue\'; font-size: 16px; }&lt;/style&gt;Card relevant data&lt;br&gt;04-XXX-XXX-18&lt;br&gt;Valid until: 01/01/2016</string>
+    <string name="formatted_transaction_data_2" formatted="false">&lt;style&gt; body { font-family: \'HelveticaNeue\'; font-size: 16px; }&lt;/style&gt;Withdrawal</string>
+    <string name="formatted_transaction_data_3" formatted="false">&lt;style&gt; body { font-family: \'HelveticaNeue\'; font-size: 16px; }&lt;/style&gt;Amount&lt;br&gt;$ 150.00</string>
+    <string name="formatted_transaction_data_4" formatted="false">&lt;style&gt; body { font-family: \'HelveticaNeue\'; font-size: 16px; }&lt;/style&gt;Advertisement card offer</string>
+    <string name="formatted_transaction_data_5" formatted="false">&lt;style&gt; body { font-family: \'HelveticaNeue\'; font-size: 16px; }&lt;/style&gt;From 12323432&lt;br&gt;$ 150.00&lt;br&gt;5:4 / 10:1 / 20:1 / 50:2</string>
+    <string name="formatted_workstartion_data_1" formatted="false">&lt;style&gt; body { font-family: \'HelveticaNeue\'; font-size: 16px;} .light { color:grey; } &lt;/style&gt;C 20, R 4&lt;br&gt;&lt;div class=\'light\'&gt;02/04/2014 09:24:07&lt;/div&gt;All doors closed</string>
+    <string name="formatted_workstartion_data_2" formatted="false">&lt;style&gt; body { font-family: \'HelveticaNeue\'; font-size: 16px;} .light { color:grey; } &lt;/style&gt;C 10, R 1&lt;br&gt;&lt;div class=\'light\'&gt;03/04/2014 10:04:55&lt;/div&gt;Error card reader</string>
+    <string name="formatted_workstartion_data_3" formatted="false">&lt;style&gt; body { font-family: \'HelveticaNeue\'; font-size: 16px;} .light { color:grey; } &lt;/style&gt;C 13, R 6&lt;br&gt;&lt;div class=\'light\'&gt;04/04/2014 11:31:41&lt;/div&gt;All doors closed</string>
+    <string name="formatted_workstartion_data_4" formatted="false">&lt;style&gt; body { font-family: \'HelveticaNeue\'; font-size: 16px;} .light { color:grey; } &lt;/style&gt;C 11, R 2&lt;br&gt;&lt;div class=\'light\'&gt;05/04/2014 10:11:03&lt;/div&gt;Operator at workstation</string>
+    <string name="hud_errorloadingdata" formatted="false">Erreur de chargement des données</string>
+    <string name="hud_errorloadingdata_mapview" formatted="false">Aucun distributeur de billets n\'a été trouvé dans le rayon donné près de chez vous.</string>
+    <string name="hud_getbranches" formatted="false">Chargement des agences ...</string>
+    <string name="hud_getconfig" formatted="false">Obtenir configuration...</string>
+    <string name="hud_getwkstdata" formatted="false">Chargement des données ...</string>
+    <string name="hud_information" formatted="false">Information</string>
+    <string name="hud_invalid_url" formatted="false">Invalid server URL</string>
+    <string name="hud_loading" formatted="false">Chargement des données</string>
+    <string name="hud_loginfailed" formatted="false">Echec connexion</string>
+    <string name="hud_logout" formatted="false">En cours de déconnexion...</string>
+    <string name="hud_performlogin" formatted="false">En cours de connexion...</string>
+    <string name="hud_sendcommand" formatted="false">Envoie une instruction.</string>
+    <string name="hud_wronguserorpassword" formatted="false">Login failed. Wrong user name or password.</string>
+    <string name="info_0" formatted="false">Vous avez été déconnecté pour des raisons de sécurité.</string>
+    <string name="information_assistcanceled" formatted="false">The current transaction has been canceled or a timeout occurred.</string>
+    <string name="label_no" formatted="false">Non</string>
+    <string name="label_password" formatted="false">Password</string>
+    <string name="label_reauthenticate_after_background_authenticate" formatted="false">Authenticate</string>
+    <string name="label_reauthenticate_after_background_change_user" formatted="false">Change user</string>
+    <string name="label_reauthenticate_after_background_message" formatted="false">You have to reauthenticate yourself. Please input your password again.</string>
+    <string name="label_reauthenticate_after_background_title" formatted="false">Password required</string>
+    <string name="label_yes" formatted="false">Oui</string>
+    <string name="last_name_1" formatted="false">Newman</string>
+    <string name="last_name_10" formatted="false">Spencer</string>
+    <string name="last_name_2" formatted="false">Miller</string>
+    <string name="last_name_3" formatted="false">Gerard</string>
+    <string name="last_name_4" formatted="false">Winter</string>
+    <string name="last_name_5" formatted="false">Cage</string>
+    <string name="last_name_6" formatted="false">Cook</string>
+    <string name="last_name_7" formatted="false">Smith</string>
+    <string name="last_name_8" formatted="false">Hamilton</string>
+    <string name="last_name_9" formatted="false">Picard</string>
+    <string name="limitoperationresult_0" formatted="false">Limit approval result unknown.</string>
+    <string name="limitoperationresult_11" formatted="false">Limit approval not authorized.</string>
+    <string name="limitoperationresult_2" formatted="false">Limit approval transaction is already claimed.</string>
+    <string name="limitoperationresult_3" formatted="false">Limit approval transaction not found.</string>
+    <string name="limitoperationresult_4" formatted="false">Limit approval error. (result: 4)</string>
+    <string name="limitoperationresult_5" formatted="false">Limit approval error. (result: 5)</string>
+    <string name="limitoperationresult_6" formatted="false">Limit approval failed to set data.</string>
+    <string name="limitoperationresult_7" formatted="false">Limit approval illegal argument passed.</string>
+    <string name="limitoperationstate_0" formatted="false">Unknown</string>
+    <string name="limitoperationstate_1" formatted="false">Pending</string>
+    <string name="limitoperationstate_2" formatted="false">Cancelled</string>
+    <string name="limitoperationstate_3" formatted="false">Approved</string>
+    <string name="limitoperationstate_4" formatted="false">Declined</string>
+    <string name="limitoperationstate_5" formatted="false">Claimed</string>
+    <string name="limitoperationstate_6" formatted="false">Finished</string>
+    <string name="local_authorization_button_cancel" formatted="false">Annuler</string>
+    <string name="local_authorization_button_no" formatted="false">No</string>
+    <string name="local_authorization_button_ok" formatted="false">Ok</string>
+    <string name="local_authorization_button_yes" formatted="false">Yes</string>
+    <string name="local_authorization_error_caption" formatted="false">Error occurred.</string>
+    <string name="local_authorization_error_touch_id_required" formatted="false">Touch-ID authorization required!</string>
+    <string name="local_authorization_fallback_message" formatted="false">Tapez votre nom d\'utilisateur et mot de passe.</string>
+    <string name="local_authorization_fallback_title" formatted="false">Authentification nécessaire</string>
+    <string name="local_authorization_needed" formatted="false">Pour utiliser l\'application intelligente Teller vous devez vous authentifier à l\'aide de votre empreinte digitale.</string>
+    <string name="local_authorization_store_password_message" formatted="false">Voulez-vous utiliser pour vous connecter Touch-ID à l\'avenir?</string>
+    <string name="local_authorization_store_password_title" formatted="false">Utilisez Touch-ID?</string>
+    <string name="local_authorization_update_password_message" formatted="false">Voulez-vous mettre à jour vos informations d\'identification?</string>
+    <string name="local_authorization_update_password_title" formatted="false">Mettre à jour?</string>
+    <string name="local_state_open_consumer" formatted="false">Open Consumer</string>
+    <string name="location_service_not_enabled" formatted="false">Service de localisation pas activé. Pour utiliser toutes les fonctionnalités de l\'application, vous devez activer le service de localisation.</string>
+    <string name="message_please_wait" formatted="false">Un moment s\'il vous plait.</string>
+    <string name="newtown_airport" formatted="false">Newton Airport</string>
+    <string name="newtown_beaches" formatted="false">Newton Beaches</string>
+    <string name="newtown_city_east" formatted="false">Newton Citty East</string>
+    <string name="newtown_south_mall" formatted="false">Newton South Mall</string>
+    <string name="payment_authorized_title" formatted="false">Payment authorized.</string>
+    <string name="payments_select_account_message" formatted="false">Please select an account to authorize the payment.</string>
+    <string name="payments_select_account_title" formatted="false">Select an account!</string>
+    <string name="please_authenicate" formatted="false">S\'il vous plaît authentifier</string>
+    <string name="please_select" formatted="false">Please select ...</string>
+    <string name="prestage_amount" formatted="false">Amount</string>
+    <string name="prestage_amount_and_denomination" formatted="false">Amount and denomination</string>
+    <string name="prestage_any_notes" formatted="false">Any notes</string>
+    <string name="prestage_button_confirm" formatted="false">Confirm</string>
+    <string name="prestage_button_secure_code" formatted="false">Securce Code</string>
+    <string name="prestage_cashin_secure_code_title" formatted="false">Please enter secure code for pre-stage cashin</string>
+    <string name="prestage_cashin_secure_code_txcode_title" formatted="false">Transaction code for pre-stage cashin</string>
+    <string name="prestage_cashout_secure_code_title" formatted="false">Please enter secure code for pre-stage cashout</string>
+    <string name="prestage_cashout_secure_code_txcode_title" formatted="false">Transaction code for pre-stage cashout</string>
+    <string name="prestage_chashin_amount_selection_title" formatted="false">Create pre-stage cashin</string>
+    <string name="prestage_chashout_amount_selection_title" formatted="false">Enter amount for pre-stage cashout</string>
+    <string name="prestage_currency" formatted="false">Currency</string>
+    <string name="prestage_denomination" formatted="false">Denomination</string>
+    <string name="prestage_denomination_scope" formatted="false">Scope</string>
+    <string name="prestage_error_access_code_not_generated" formatted="false">The access code generation was not successful</string>
+    <string name="prestage_evenly_mixed" formatted="false">Evenly mixed</string>
+    <string name="prestage_high_notes_prefered" formatted="false">High notes</string>
+    <string name="prestage_low_notes_prefered" formatted="false">Low notes</string>
+    <string name="prestage_phone_number" formatted="false">Mobile number</string>
+    <string name="prestage_phone_number_hint" formatted="false">Type in your mobile number</string>
+    <string name="prestage_please_remember_code" formatted="false">Please remember this code. You\'ll need it at ATM.</string>
+    <string name="prestage_scope_all_devices" formatted="false">All devices</string>
+    <string name="prestage_scope_branch_only" formatted="false">Branch only</string>
+    <string name="prestage_secure_code" formatted="false">Secure code</string>
+    <string name="prestage_secure_code_handover_message" formatted="false">Please handover tablet now. Thank you.</string>
+    <string name="prestage_secure_code_handover_title" formatted="false">Your secure code is accepted</string>
+    <string name="prestage_secure_code_hint" formatted="false">Your secure code (four digits)</string>
+    <string name="prestage_smallest_total_amount_hint" formatted="false">The smallest denomination is: </string>
+    <string name="prestage_total_amount_hint" formatted="false">Total amount </string>
+    <string name="prestage_transaction_code" formatted="false">Transaction Code</string>
+    <string name="prestage_your_transaction_code" formatted="false">Your transaction code</string>
+    <string name="refresh_update" formatted="false">Updating</string>
+    <string name="sam_received" formatted="false">SAM received</string>
+    <string name="sam_time" formatted="false">Time</string>
+    <string name="sam_workstation" formatted="false">Workstation</string>
+    <string name="search_access_code" formatted="false">Code d\'accès</string>
+    <string name="search_accounts" formatted="false">Balance</string>
+    <string name="search_business" formatted="false">Entreprise</string>
+    <string name="search_business_search" formatted="false">Entreprise recherche </string>
+    <string name="search_consumer" formatted="false">Consommateur</string>
+    <string name="search_consumer_search" formatted="false">Consommateur recherche </string>
+    <string name="search_for_cardless_auth" formatted="false">pour l\'authentification sans carte</string>
+    <string name="search_for_prestage_cashin" formatted="false">pour l\'dépot sans carte</string>
+    <string name="search_for_prestage_cashout" formatted="false">pour l\'retrait sans carte</string>
+    <string name="search_get_acces_code" formatted="false">Code d\'accès pour l\'authentification non-carte</string>
+    <string name="search_owner_signer" formatted="false">Propriétaire/Signer</string>
+    <string name="search_primary_identifier" formatted="false">Identifiant primaire</string>
+    <string name="search_results" formatted="false">Résultat de la recherche</string>
+    <string name="search_secondary_identifier" formatted="false">Identifiant secondaire</string>
+    <string name="search_select_conductor" formatted="false">Sélectionnez conducteur </string>
+    <string name="search_select_for_prestage_cashin" formatted="false">et compte bancaire pour l\'dépot sans carte</string>
+    <string name="search_select_for_prestage_cashout" formatted="false">et compte bancaire pour l\'retrait sans carte</string>
+    <string name="search_selected_account" formatted="false">Compte sélectionné</string>
+    <string name="search_your_acces_code" formatted="false">Code d\'accès</string>
+    <string name="state_cardRetracted" formatted="false">Carte retirée</string>
+    <string name="state_checkValidation" formatted="false">Validation du chèque</string>
+    <string name="state_customerDispensingAmount" formatted="false">Distribution d\'argent</string>
+    <string name="state_customerEntersHisPIN" formatted="false">Saisi son code</string>
+    <string name="state_customerHasInsertedCard" formatted="false">Carte insérée</string>
+    <string name="state_customerHasSelectAmount" formatted="false">A sélectionné un montant</string>
+    <string name="state_customerHasTakenCard" formatted="false">Carte capturée</string>
+    <string name="state_customerHasTakenMoney" formatted="false">Argent récupéré</string>
+    <string name="state_customerIsSelectFunct" formatted="false">Sélection de la fonction</string>
+    <string name="state_customerIsWatchingDiMa" formatted="false">Regarde DiMa</string>
+    <string name="state_customerPresentingMoney" formatted="false">Présentation de l\'argent</string>
+    <string name="state_customerSelectAmount" formatted="false">Sélectionne un montant</string>
+    <string name="state_default" formatted="false">Etat inconnu reçu</string>
+    <string name="state_generalTransaction" formatted="false">Transaction</string>
+    <string name="state_limitApproval" formatted="false">Limite approuvée</string>
+    <string name="state_moneyRetracted" formatted="false">Argent ravalé</string>
+    <string name="state_noCustomerAtDevice" formatted="false">Aucun client sur l\'automate</string>
+    <string name="state_transactionAborted" formatted="false">Transaction annulée</string>
+    <string name="street_1" formatted="false">1646 Country Road 23</string>
+    <string name="street_10" formatted="false">148 Main Creek Rd.</string>
+    <string name="street_2" formatted="false">440 Keyes Road 11</string>
+    <string name="street_3" formatted="false">E 12th Street</string>
+    <string name="street_4" formatted="false">W 147th Street, Apt. 23K</string>
+    <string name="street_5" formatted="false">23 Dickson Rd.</string>
+    <string name="street_6" formatted="false">109 Cedar St.</string>
+    <string name="street_7" formatted="false">94 Salt Mdws.</string>
+    <string name="street_8" formatted="false">Citizen Plz. 22</string>
+    <string name="street_9" formatted="false">321 W Chestnut Rd.</string>
+    <string name="supportoperationresult_0" formatted="false">Support request result unknown.</string>
+    <string name="supportoperationresult_2" formatted="false">Support request transaction is already claimed.</string>
+    <string name="supportoperationresult_3" formatted="false">Support request transaction not found.</string>
+    <string name="supportoperationresult_4" formatted="false">Support request error. (result: 4)</string>
+    <string name="supportoperationresult_5" formatted="false">Support request error. (result: 5)</string>
+    <string name="supportoperationresult_6" formatted="false">Support request failed to set data.</string>
+    <string name="supportoperationresult_7" formatted="false">Support request illegal argument passed.</string>
+    <string name="teller_campin_name_1" formatted="false">Credit card A</string>
+    <string name="teller_campin_name_2" formatted="false">Credit card B</string>
+    <string name="teller_campin_name_3" formatted="false">Loan offer 1</string>
+    <string name="teller_campin_name_4" formatted="false">Loan offer 2</string>
+    <string name="teller_campin_name_5" formatted="false">Multi accounts</string>
+    <string name="transaction_cash_deposit_prepared_message" formatted="false">This cash deposit transaction can be authorized and performed at any DieboldNixdorf Bank ATM.</string>
+    <string name="transaction_name_cash_deposit" formatted="false">Dépôt en espèces</string>
+    <string name="transaction_name_transfer" formatted="false">Transfert d\'argent</string>
+    <string name="transaction_name_tx_list" formatted="false">Liste des transactions</string>
+    <string name="transaction_name_withdrawal" formatted="false">Retrait en espèces</string>
+    <string name="transaction_prepared" formatted="false">préparé</string>
+    <string name="transaction_transfer_prepared_message" formatted="false">This cash transfer transaction can be authorized and performed at any DieboldNixdorf Bank ATM.</string>
+    <string name="transaction_withdrawal_prepared_message" formatted="false">This cash withdrawal transaction can be authorized and performed at any DieboldNixdorf Bank ATM.</string>
+    <string name="transactiontype_accountmovement" formatted="false">Account Movement</string>
+    <string name="transactiontype_accountoverview" formatted="false">Account Overview</string>
+    <string name="transactiontype_accountselection" formatted="false">Account Selection</string>
+    <string name="transactiontype_cashin" formatted="false">Cash In</string>
+    <string name="transactiontype_cashpayment" formatted="false">Cash Payment</string>
+    <string name="transactiontype_checkcashing" formatted="false">Check cashing</string>
+    <string name="transactiontype_checkdeposit" formatted="false">Check deposit</string>
+    <string name="transactiontype_creditorselection" formatted="false">Creditor Selection</string>
+    <string name="transactiontype_envelopedeposit" formatted="false">Envelope Deposit</string>
+    <string name="transactiontype_login" formatted="false">Start user session</string>
+    <string name="transactiontype_logout" formatted="false">End user session</string>
+    <string name="transactiontype_paymentquery" formatted="false">Payment Query</string>
+    <string name="transactiontype_pinactivation" formatted="false">PIN-Activation</string>
+    <string name="transactiontype_pinchange" formatted="false">PIN-Change</string>
+    <string name="transactiontype_pincheck" formatted="false">PIN Check</string>
+    <string name="transactiontype_relogin" formatted="false">Card validation</string>
+    <string name="transactiontype_statementprint" formatted="false">Statement Print</string>
+    <string name="transactiontype_transfer" formatted="false">Transfer</string>
+    <string name="transactiontype_unknown" formatted="false">Unknown</string>
+    <string name="transactiontype_withdrawal" formatted="false">Withdrawal</string>
+    <string name="validation_error" formatted="false">Validation error</string>
+    <string name="validation_error_password_too_short" formatted="false">Password empty or too short.</string>
+    <string name="viewctrl_currentDisplayGroup" formatted="false">Current display group</string>
+    <string name="viewctrl_displayGroup" formatted="false">Display group</string>
+    <string name="viewctrl_selectDisplayGroup" formatted="false">Display group selection</string>
+    <string name="wkstcell_assistance" formatted="false">Assistance requise</string>
+    <string name="wkstcell_assistancecheck" formatted="false">Check Validation</string>
+    <string name="wkstcell_assistancelimit" formatted="false">Limit Approval</string>
+    <string name="wkstcell_assistancesupport" formatted="false">Support Request</string>
+    <string name="wkstcell_atm" formatted="false">DAB</string>
+    <string name="wkstcell_ccdm" formatted="false">CCDM</string>
+    <string name="wkstcell_commerror" formatted="false">Erreur de connexion</string>
+    <string name="wkstcell_crs" formatted="false">CRS</string>
+    <string name="wkstcell_outofservice" formatted="false">Hors service</string>
+    <string name="wkstcell_pos" formatted="false">POS</string>
+    <string name="wkstcell_sst" formatted="false">SST</string>
+    <string name="wkstcell_stateunknown" formatted="false">Inconnu</string>
+    <string name="wkstcell_stp" formatted="false">STP</string>
+    <string name="wkstclienttype_ATM" formatted="false">ATM</string>
+    <string name="wkstclienttype_CCDM" formatted="false">CCDM</string>
+    <string name="wkstclienttype_CRS" formatted="false">CRS</string>
+    <string name="wkstclienttype_INVALID" formatted="false">---</string>
+    <string name="wkstclienttype_POS" formatted="false">POS</string>
+    <string name="wkstclienttype_SST" formatted="false">SST</string>
+    <string name="wkstclienttype_STP" formatted="false">STP</string>
+    <string name="wkstdetails_costcenter" formatted="false">Centre de coûts</string>
+    <string name="wkstdetails_installedon" formatted="false">Installé sur</string>
+    <string name="wkstdetails_placement" formatted="false">Emplacement</string>
+    <string name="wkstdetails_primanota" formatted="false">Primanota</string>
+    <string name="wkstdetails_profile" formatted="false">Profil Poste de travail</string>
+    <string name="wkstdetails_refcurrency" formatted="false">Devise de référence</string>
+    <string name="wkstdetails_serialnumber" formatted="false">Numéro de série</string>
+    <string name="wkstdetails_state" formatted="false">Statut</string>
+    <string name="zip_code_1" formatted="false">12832-4925</string>
+    <string name="zip_code_10" formatted="false">19808</string>
+    <string name="zip_code_2" formatted="false">13502-2046</string>
+    <string name="zip_code_3" formatted="false">10009-3605</string>
+    <string name="zip_code_4" formatted="false">10039-4352</string>
+    <string name="zip_code_5" formatted="false">23701</string>
+    <string name="zip_code_6" formatted="false">02818</string>
+    <string name="zip_code_7" formatted="false">03842</string>
+    <string name="zip_code_8" formatted="false">02903</string>
+    <string name="zip_code_9" formatted="false">19713</string>
+</resources>
